@@ -17,7 +17,7 @@ and on-device inference. B.Tech CSE · SRMIST Chennai · 2023–2027.
 
 [shoryamishra65@gmail.com](mailto:shoryamishra65@gmail.com) · 
 [linkedin](https://linkedin.com/in/shoryakumar-mishra) · 
-[X/twitter](https://twitter.com/SMishra61)
+[X/twitter](https://twitter.com/SMishra61) · 
 [Resume](https://drive.google.com/file/d/1VsuGCMNOVpJwATsvpJBafKfln_mAQiir/view?usp=sharing)
 
 ---
