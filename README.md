@@ -122,7 +122,7 @@ AWS Certified AI Practitioner · AWS Certified ML Engineer – Associate · NVID
 
 <!-- OSS-AUTO:START -->
 
-![Pull Requests](https://img.shields.io/badge/Pull%20Requests-54-0969da?style=flat-square&logo=github) ![Merged PRs](https://img.shields.io/badge/Merged%20PRs-18-2ea44f?style=flat-square&logo=github) ![Open PRs](https://img.shields.io/badge/Open%20PRs-36-d29922?style=flat-square&logo=github) ![Issues Solved](https://img.shields.io/badge/Issues%20Solved-9-8250df?style=flat-square&logo=github) ![PR Commits](https://img.shields.io/badge/PR%20Commits-162-6e7781?style=flat-square&logo=github)
+![Pull Requests](https://img.shields.io/badge/Pull%20Requests-55-0969da?style=flat-square&logo=github) ![Merged PRs](https://img.shields.io/badge/Merged%20PRs-18-2ea44f?style=flat-square&logo=github) ![Open PRs](https://img.shields.io/badge/Open%20PRs-37-d29922?style=flat-square&logo=github) ![Issues Solved](https://img.shields.io/badge/Issues%20Solved-9-8250df?style=flat-square&logo=github) ![PR Commits](https://img.shields.io/badge/PR%20Commits-165-6e7781?style=flat-square&logo=github)
 
 > Top 5 upstream contributions · ranked by stars with merged PR weightage · automatically updated
 
@@ -131,8 +131,8 @@ AWS Certified AI Practitioner · AWS Certified ML Engineer – Associate · NVID
 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | ⭐ 51.6k | 3 | 1 | 2 | 12 | 1 | ✅ [#126020](https://github.com/ClickHouse/ClickHouse/pull/126020) — Fix NATS consumer starvation during flush intervals<br>🟡 [#124643](https://github.com/ClickHouse/ClickHouse/pull/124643) — Fix compression-aware schema caching for file and URL reads |
 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | ⭐ 44.0k | 1 | 1 | 0 | 1 | 0 | ✅ [#26469](https://github.com/duckdb/duckdb/pull/26469) — Fix #26433: Do not drop filter when LIKE/ILIKE pattern is NULL |
 | [bytecodealliance/wasmtime](https://github.com/bytecodealliance/wasmtime) | ⭐ 19.0k | 1 | 1 | 0 | 3 | 1 | ✅ [#14947](https://github.com/bytecodealliance/wasmtime/pull/14947) — cranelift: handle interrupt_poll in inliner and emit stack map at fault… |
-| [amir20/dozzle](https://github.com/amir20/dozzle) | ⭐ 15.1k | 1 | 1 | 0 | 2 | 1 | ✅ [#5335](https://github.com/amir20/dozzle/pull/5335) — fix(logs): detect Fail2ban log levels correctly |
-| [apache/datafusion](https://github.com/apache/datafusion) | ⭐ 9.9k | 1 | 1 | 0 | 1 | 1 | ✅ [#25475](https://github.com/apache/datafusion/pull/25475) — fix: preserve null treatment when unparsing window and aggregate functi… |
+| [amir20/dozzle](https://github.com/amir20/dozzle) | ⭐ 15.2k | 1 | 1 | 0 | 2 | 1 | ✅ [#5335](https://github.com/amir20/dozzle/pull/5335) — fix(logs): detect Fail2ban log levels correctly |
+| [apache/datafusion](https://github.com/apache/datafusion) | ⭐ 9.8k | 1 | 1 | 0 | 1 | 1 | ✅ [#25475](https://github.com/apache/datafusion/pull/25475) — fix: preserve null treatment when unparsing window and aggregate functi… |
 
 [View all pull requests](https://github.com/pulls?q=is%3Apr+author%3AShoryamishra61) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShoryamishra61)
 
